@@ -1,0 +1,32 @@
+
+body{
+    background-color: black;
+    color: white;
+    text-align: center;
+    font-family: Arial;
+}
+
+.poster{
+    margin-top: 50px;
+}
+
+img{
+    border: 5px solid white;
+    width: 300px;
+}
+
+h1{
+    font-size: 50px;
+}
+
+p{
+    width: 400px;
+    margin: auto;
+}
+
+
+
+
+
+
+
